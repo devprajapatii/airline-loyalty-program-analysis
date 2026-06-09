@@ -60,14 +60,14 @@ Contains customer profile and membership details:
 
 Contains customer travel and rewards information:
 
-*Loyalty Number
-*Year
-*Month
-*Total Flights
-*Distance
-*Points Accumulated
-*Points Redeemed
-*Dollar Cost Points Redeemed
+* Loyalty Number
+* Year
+* Month
+* Total Flights
+* Distance
+* Points Accumulated
+* Points Redeemed
+* Dollar Cost Points Redeemed
 
 ---
 
