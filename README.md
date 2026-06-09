@@ -38,26 +38,36 @@ This project addresses these challenges through data analysis and interactive da
 
 Contains customer profile and membership details:
 
-* Customer ID
+* Loyalty Number
+* Country
+* Province
+* City
+* Postal Code
 * Gender
 * Education
-* Marital Status
-* Province
 * Salary
-* Loyalty Card Type
-* Enrollment Information
-* Customer Lifetime Value (CLV)
+* Marital Status
+* Loyalty Card
+* CLV
+* Enrollment Type
+* Enrollment Year
+* Enrollment Month
+* Cancellation Year
+* Cancellation Month
+
 
 ### Customer Flight Activity
 
 Contains customer travel and rewards information:
 
-* Flight Counts
-* Distance Traveled
-* Points Accumulated
-* Points Redeemed
-* Reward Balance
-* Travel Dates
+*Loyalty Number
+*Year
+*Month
+*Total Flights
+*Distance
+*Points Accumulated
+*Points Redeemed
+*Dollar Cost Points Redeemed
 
 ---
 
@@ -260,7 +270,7 @@ The solution helps stakeholders understand customer behavior, monitor loyalty pr
 **Dev Prajapati**
 
 B.E. Information Technology Student
-Aspiring Data Analyst | SQL | Power BI | Data Analytics
+|Aspiring Data Analyst | SQL | Power BI | Data Analytics
 
 ---
 
